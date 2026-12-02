@@ -128,6 +128,7 @@ p { margin: 0 0 1em; color: var(--texto-suave); text-wrap: pretty; }
   position: relative; isolation: isolate; overflow: clip;
   min-height: 100vh; padding: 18vh var(--gutter);
   display: grid; align-content: center;
+  grid-template-columns: minmax(0, 1fr); /* sem isso a grade dos cartões estourava a largura no celular */
 }
 .secao-grade { width: 100%; max-width: var(--largura); margin: 0 auto; display: grid; grid-template-columns: minmax(0, 560px) 1fr; }
 .secao-grade--direita { grid-template-columns: 1fr minmax(0, 560px); }
